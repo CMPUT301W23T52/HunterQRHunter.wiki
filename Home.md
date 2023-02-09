@@ -4,8 +4,11 @@
 
 
 ### Project Part 2 Deliverables
-[Product Backlog](https://github.com/CMPUT301W23T52/HunterQRHunter/wiki/Product-Backlog)
-[[Product Backlog]]
+- [[Product Backlog]]
+- [[UI Mockups]]
+- [[Storyboard Sequences]]
+- [[Object-Oriented Analysis]]
+- (do we need tool use in the wiki?)
 
 ### Project Part 3 Deliverables
 
