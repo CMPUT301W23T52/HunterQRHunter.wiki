@@ -1,9 +1,13 @@
 # Welcome to the HunterQRHunter wiki!
 
 ### Team Members
------
-Yongbin Kim
------
+- Yongbin Kim (yongbin4)
+- Dohyun Kim (kdhminime)
+- Everett Denman (somekindabird)
+- Shafi Haque (sshaque13)
+- lingfeng zhu (lingfen1)
+- iheoma omorotionmwan (iheomach)
+
 
 
 ### Meeting Minutes
