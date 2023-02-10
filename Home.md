@@ -19,7 +19,6 @@
 - [[UI Mockups]]
 - [[Storyboard Sequences]]
 - [[Object-Oriented Analysis]]
-- (do we need tool use in the wiki?)
 
 ### Project Part 3 Deliverables
 
