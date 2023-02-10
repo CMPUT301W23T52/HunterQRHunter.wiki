@@ -15,7 +15,7 @@
 
 
 ### Project Part 2 Deliverables
-- [[Product Backlog]]
+- [[Product Backlog]] - [Project Page](https://github.com/orgs/CMPUT301W23T52/projects/1)
 - [[UI Mockups]]
 - [[Storyboard Sequences]]
 - [[Object-Oriented Analysis]]
