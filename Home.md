@@ -1,6 +1,9 @@
 # Welcome to the HunterQRHunter wiki!
 
 ### Team Members
+-----
+Yongbin Kim
+-----
 
 
 ### Meeting Minutes
