@@ -4,3 +4,4 @@
 
 ### Plaintext
 (*Add in the plaintext stuff here*)
+[CRC Cards.pdf](https://github.com/CMPUT301W23T52/HunterQRHunter/files/10719519/CRC.Cards.pdf)
