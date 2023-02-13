@@ -15,7 +15,7 @@
 
 
 ### Project Part 2 Deliverables
-- [[Product Backlog]] - [Project Page](https://github.com/orgs/CMPUT301W23T52/projects/1)
+- [Project Page](https://github.com/orgs/CMPUT301W23T52/projects/1)
 - [[UI Mockups]]
 - [Object Oriented Analysis](https://github.com/CMPUT301W23T52/HunterQRHunter/wiki/Object-Oriented-Analysis-(CRC-Cards))
 
