@@ -18,7 +18,7 @@
 - [[Product Backlog]] - [Project Page](https://github.com/orgs/CMPUT301W23T52/projects/1)
 - [[UI Mockups]]
 - [[Storyboard Sequences]]
-- [[Object-Oriented Analysis]]
+- [[Object-Oriented Analysis]] - [CRC Cards - Google Drawings](https://docs.google.com/drawings/d/1402Z7oY_fvv_tJJMKur-RqLIlvTKEeCMCb83Qi1fq2E/edit)
 
 ### Project Part 3 Deliverables
 
