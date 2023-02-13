@@ -4,8 +4,7 @@
 ### Screen Components:
 <img width="587" alt="Screenshot 2023-02-13 at 11 50 46 AM" src="https://user-images.githubusercontent.com/91082935/218547898-e2113ca6-f4f3-4704-8253-db46eef6a87a.png">
 
-<img width="730" alt="Screenshot 2023-02-12 at 11 54 18 PM" src="https://user-images
-.githubusercontent.com/91082935/218390733-c8c6363d-ba4f-497f-a956-d4a156f9c567.png">
+<img width="730" alt="Screenshot 2023-02-12 at 11 54 18 PM" src="https://user-images.githubusercontent.com/91082935/218390733-c8c6363d-ba4f-497f-a956-d4a156f9c567.png">
 
 <img width="306" alt="Screenshot 2023-02-13 at 11 51 28 AM" src="https://user-images.githubusercontent.com/91082935/218548045-bcd01685-cd58-4ea9-8f01-063fdc98fcee.png">
 
