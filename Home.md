@@ -12,7 +12,9 @@
 
 ### Meeting Minutes
 Lab Meeting: [[2023-02-09]]<br />
-Standup Meeting: [[2023-02-13]]
+Standup Meeting: [[2023-02-13]]<br />
+Lab Meeting: [[2023-02-16]]
+
 
 
 ### Project Part 2 Deliverables
