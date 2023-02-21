@@ -13,7 +13,8 @@
 ### Meeting Minutes
 Lab Meeting: [[2023-02-09]]<br />
 Standup Meeting: [[2023-02-13]]<br />
-Lab Meeting: [[2023-02-16]]
+Lab Meeting: [[2023-02-16]]<be />
+Sprint planning Meeting: [[2023-02-21]]
 
 
 
