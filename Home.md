@@ -14,7 +14,8 @@
 Lab Meeting: [[2023-02-09]]<br />
 Standup Meeting: [[2023-02-13]]<br />
 Lab Meeting: [[2023-02-16]]<br />
-Sprint planning Meeting: [[2023-02-21]]
+Sprint planning Meeting: [[2023-02-21]]<br />
+Lab Meeting: [[2023-03-02]]
 
 
 
