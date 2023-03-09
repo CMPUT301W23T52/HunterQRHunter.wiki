@@ -26,6 +26,7 @@ Lab Meeting: [[2023-03-02]]
 
 
 ### Project Part 3 Deliverables
+[UML Diagram](https://app.diagrams.net/#G1PgV0379NtCX01zFoViUPEirqPx_W2H65)
 
 
 ### Project Part 4 Deliverables
