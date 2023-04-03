@@ -9,5 +9,6 @@ Finish whatever is left on our half-point issue (4 undone due to withdrawal of t
 Work on the rest of the issue (10 more issues)
 
 ### 03.27 - 04.03
-make tests and javadocs
+make tests and javadocs,
+
 Finalize the project part 4 
