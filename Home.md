@@ -38,3 +38,9 @@ Weekly Meeting: [[2023-03-23]]<be />
 
 
 ### Project Part 4 Deliverables
+- [UML Diagram](https://app.diagrams.net/#G1PgV0379NtCX01zFoViUPEirqPx_W2H65)
+- [UI Mockups and Storyboard (Updated)](https://github.com/CMPUT301W23T52/HunterQRHunter/wiki/UI-Mockups)
+- [Object Oriented Analysis (Updated)](https://github.com/CMPUT301W23T52/HunterQRHunter/wiki/Object-Oriented-Analysis-(CRC-Cards))
+- [[Part 4 Product backlog (updated)]]
+- [[Part 4 Sprint Planning]]
+
